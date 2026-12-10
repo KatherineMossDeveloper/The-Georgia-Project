@@ -1,11 +1,11 @@
 # The Georgia project on https://github.com/KatherineMossDeveloper/The-Georgia-Project/tree/main
 # GAdata.py
 #
-# This file contains a class that creates the data objects for the model.  It will apply ResNet-specific
+# This file contains a class that creates the data objects for the feature_model.  It will apply ResNet-specific
 # preprocessing to all three types of data object types:  training, validation, and testing.  The mods are...
 # scaling:  rescaled from the [0, 255] range (default for 8-bit RGB images) to the range [-1, 1].
 # mean subtraction:  subtract ImageNet average color values.  red, 123.68; green, 116.779; blue, 103.939.
-# Note that the model in GAmodel is resnet101, but the preprocess_input is from resnet50 because   
+# Note that the feature_model in GAmodel is resnet101, but the preprocess_input is from resnet50 because
 # the pre-processing is identical, and keras did not create one for the resnet101.
 #
 # class DataObjectGeneration

@@ -22,7 +22,7 @@
 # Edit the folder_prefix variable to point to the Georgia Project code on your pc.
 # Do the same for the classification activation folders, if needed.
 # Save the weights file downloaded from the Georgia Project on GitHub to the \inference
-# folder, or you can use the weights file that you created after training the model.
+# folder, or you can use the weights file that you created after training the feature_model.
 # If you created you own weights file, its name will include a date and time stamp,
 # so change the weights_file variable accordingly.
 # #############################################################################################
@@ -35,7 +35,7 @@ from GA_similarityd3blocks import similarityd3blocks_driver
 from GA_camoverlays import camoverlays_driver
 
 # step 0.  set up the path to your image folder and weights file
-folder_prefix = r"C:\Users\mossr\PycharmProjects\pythonProject\TestProject\work\Transformer\The-Georgia-Project-1.5.6\The-Georgia-Project-1.5.6"  # edit this before running the code.
+folder_prefix = r"C:\Users\mossr\PycharmProjects\pythonProject\TestProject\work\Transformer\The-Georgia-Project-1.6.0\The-Georgia-Project-1.6.0"  # edit this before running the code.
 
 # for the weights file...
 weights_folder = folder_prefix + r"\images_testing\GAweights.h5"
@@ -44,7 +44,7 @@ weights_folder = folder_prefix + r"\images_testing\GAweights.h5"
 image_folder = folder_prefix + r"\images_testing"
 
 # for CAM, classification activation mapping.
-BASE_DIR = Path(r"C:\Users\mossr\PycharmProjects\pythonProject\TestProject\work\Transformer\The-Georgia-Project-1.6.0\The-Georgia-Project-1.6.0")
+BASE_DIR = Path(folder_prefix)
 ORIG_DIR = BASE_DIR / "images_testing"
 ORIG_224_DIR = BASE_DIR / "images_orig224"
 JUST_CAM_DIR = BASE_DIR / "images_just_CAM"
@@ -55,7 +55,7 @@ IMG_SIZE = (224, 224)
 data_class = DataProcessor(image_folder, weights_folder, mod=1)
 data_class.setup_data()
 
-# step 2.  graph the k-means, pca values with matplotlib, using the feature model and PCA.
+# step 2.  graph the k-means, pca values with matplotlib, using the feature feature_model and PCA.
 kmeansmatplotlib_driver(data_class)
 
 # step 3.  graph the k-means, pca values in D3blocks scatter plot.
@@ -65,7 +65,8 @@ kmeansd3blocks_driver(data_class)
 similarityd3blocks_driver(data_class, limit=10000)
 
 # step 5.  generate classification activation map images.
-camoverlays_driver(base_image_dir=BASE_DIR,
+camoverlays_driver(data_class,
+                   base_image_dir=BASE_DIR,
                    original_images_dir=ORIG_DIR,
                    original_images_224_dir=ORIG_224_DIR,
                    cam_images_dir=JUST_CAM_DIR,

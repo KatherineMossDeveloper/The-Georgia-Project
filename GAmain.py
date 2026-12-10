@@ -1,7 +1,7 @@
 # The Georgia project on https://github.com/KatherineMossDeveloper/The-Georgia-Project/tree/main
 # GAmain.py
 #
-# This code trains a model on the data from the paper,
+# This code trains a feature_model on the data from the paper,
 #
 #    "In Situ Imaging Combined with Deep Learning for Crystallization Process Monitoring:  Application to Cephalexin
 #    Production".  Hossein Salami, Matthew A. McDonald, Andreas S. Bommarius, Ronald W. Rousseau, and Martha A. Grover
@@ -14,7 +14,7 @@
 # The data is here, 
 #     https://www.kaggle.com/datasets/opencrystaldata/cephalexin-reactive-crystallization?resource=download
 #
-# This code will set up the folders for training a model.  The model will load the Keras built-in
+# This code will set up the folders for training a feature_model.  The feature_model will load the Keras built-in
 # ImageNet weights.  It will train using the dataset discussed in the Salami, et al. paper cited above.
 # If the folders you designate do not exist, they will be created.
 #
@@ -30,9 +30,9 @@
 # Code structure.
 # The following modules call each other in roughly this order.
 #
-#    GAmain.py              sets up the folder system and basic variables for the model.
-#        GAmodel.py         creates the model, loads ImageNet weights, trains, and reports.
-#        GAcallbacks.py     creates the callbacks that the model uses during training.
+#    GAmain.py              sets up the folder system and basic variables for the feature_model.
+#        GAmodel.py         creates the feature_model, loads ImageNet weights, trains, and reports.
+#        GAcallbacks.py     creates the callbacks that the feature_model uses during training.
 #        GAdata.py          create the data objects.
 #        GAanalysis.py      reports on how the training went.
 #        GAutility.py       odd and ends of code.
@@ -76,7 +76,7 @@ builtin_weights = 'y'  # if using built-in weights, like ImageNet, set this to '
 
 start_time = datetime.now()
 
-# Instantiate and run the model trainer
+# Instantiate and run the feature_model trainer
 trainer = ModelTrainer(loaded_weights, builtin=builtin_weights, use_cpu_only=use_cpu, epochs_total=epochs,
                        train_dir=train_directory, val_dir=val_directory,
                        test_dir=test_directory, deliverables_dir=deliverables_folder,

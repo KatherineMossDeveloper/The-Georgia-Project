@@ -1,0 +1,2082 @@
+[
+  {
+    "source": {
+      "id": "4467a4f1-d1dd-40de-aae6-d6df60cda979",
+      "image_id": "CEX (1).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "c7f9c195-75cb-4508-86cf-b1279e33adbc",
+      "image_id": "CEX (5696).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.17045609,
+    "weight": 5.866613
+  },
+  {
+    "source": {
+      "id": "4467a4f1-d1dd-40de-aae6-d6df60cda979",
+      "image_id": "CEX (1).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
+      "image_id": "CEX (5580).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.22192868,
+    "weight": 4.505952
+  },
+  {
+    "source": {
+      "id": "4467a4f1-d1dd-40de-aae6-d6df60cda979",
+      "image_id": "CEX (1).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "64ab18b2-20e3-4d09-8bbe-4402fde82445",
+      "image_id": "CEX (6476).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.28067338,
+    "weight": 3.56286
+  },
+  {
+    "source": {
+      "id": "4467a4f1-d1dd-40de-aae6-d6df60cda979",
+      "image_id": "CEX (1).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e9f0753f-14a0-4cc5-9bad-2c2f3d6e3e3e",
+      "image_id": "CEX (2).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.29557503,
+    "weight": 3.383236
+  },
+  {
+    "source": {
+      "id": "4467a4f1-d1dd-40de-aae6-d6df60cda979",
+      "image_id": "CEX (1).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "dfd5d2c8-a25c-4027-8e45-ebe61fd8658e",
+      "image_id": "CEX (5379).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.37795873,
+    "weight": 2.645791
+  },
+  {
+    "source": {
+      "id": "e9f0753f-14a0-4cc5-9bad-2c2f3d6e3e3e",
+      "image_id": "CEX (2).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
+      "image_id": "CEX (5580).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.15844366,
+    "weight": 6.311392
+  },
+  {
+    "source": {
+      "id": "e9f0753f-14a0-4cc5-9bad-2c2f3d6e3e3e",
+      "image_id": "CEX (2).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "c7f9c195-75cb-4508-86cf-b1279e33adbc",
+      "image_id": "CEX (5696).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.19507257,
+    "weight": 5.126297
+  },
+  {
+    "source": {
+      "id": "e9f0753f-14a0-4cc5-9bad-2c2f3d6e3e3e",
+      "image_id": "CEX (2).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "4bd26de5-7f15-4a2e-8aed-2e4884597378",
+      "image_id": "CEX (3).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.29148381,
+    "weight": 3.430722
+  },
+  {
+    "source": {
+      "id": "e9f0753f-14a0-4cc5-9bad-2c2f3d6e3e3e",
+      "image_id": "CEX (2).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "4467a4f1-d1dd-40de-aae6-d6df60cda979",
+      "image_id": "CEX (1).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.29557503,
+    "weight": 3.383236
+  },
+  {
+    "source": {
+      "id": "e9f0753f-14a0-4cc5-9bad-2c2f3d6e3e3e",
+      "image_id": "CEX (2).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e2affd06-a834-4eba-942b-d41d8282fef0",
+      "image_id": "CEX (5725).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.32857792,
+    "weight": 3.043418
+  },
+  {
+    "source": {
+      "id": "4bd26de5-7f15-4a2e-8aed-2e4884597378",
+      "image_id": "CEX (3).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e9f0753f-14a0-4cc5-9bad-2c2f3d6e3e3e",
+      "image_id": "CEX (2).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.29148381,
+    "weight": 3.430722
+  },
+  {
+    "source": {
+      "id": "4bd26de5-7f15-4a2e-8aed-2e4884597378",
+      "image_id": "CEX (3).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e2affd06-a834-4eba-942b-d41d8282fef0",
+      "image_id": "CEX (5725).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.33422451,
+    "weight": 2.992001
+  },
+  {
+    "source": {
+      "id": "4bd26de5-7f15-4a2e-8aed-2e4884597378",
+      "image_id": "CEX (3).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
+      "image_id": "CEX (5580).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.39869291,
+    "weight": 2.508196
+  },
+  {
+    "source": {
+      "id": "4bd26de5-7f15-4a2e-8aed-2e4884597378",
+      "image_id": "CEX (3).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "64ab18b2-20e3-4d09-8bbe-4402fde82445",
+      "image_id": "CEX (6476).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.41406694,
+    "weight": 2.415068
+  },
+  {
+    "source": {
+      "id": "4bd26de5-7f15-4a2e-8aed-2e4884597378",
+      "image_id": "CEX (3).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "32d3e6d2-7b2e-4497-bb9c-f59f55ce928b",
+      "image_id": "PG (5946).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.41574926,
+    "weight": 2.405296
+  },
+  {
+    "source": {
+      "id": "dfd5d2c8-a25c-4027-8e45-ebe61fd8658e",
+      "image_id": "CEX (5379).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
+      "image_id": "CEX (5580).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.36137094,
+    "weight": 2.76724
+  },
+  {
+    "source": {
+      "id": "dfd5d2c8-a25c-4027-8e45-ebe61fd8658e",
+      "image_id": "CEX (5379).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "4467a4f1-d1dd-40de-aae6-d6df60cda979",
+      "image_id": "CEX (1).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.37795873,
+    "weight": 2.645791
+  },
+  {
+    "source": {
+      "id": "dfd5d2c8-a25c-4027-8e45-ebe61fd8658e",
+      "image_id": "CEX (5379).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "5b8fd572-50ec-4381-8ad3-22dd9c0cbef9",
+      "image_id": "CEX (6819).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.39982715,
+    "weight": 2.501081
+  },
+  {
+    "source": {
+      "id": "dfd5d2c8-a25c-4027-8e45-ebe61fd8658e",
+      "image_id": "CEX (5379).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e9f0753f-14a0-4cc5-9bad-2c2f3d6e3e3e",
+      "image_id": "CEX (2).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.41602816,
+    "weight": 2.403683
+  },
+  {
+    "source": {
+      "id": "dfd5d2c8-a25c-4027-8e45-ebe61fd8658e",
+      "image_id": "CEX (5379).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "64ab18b2-20e3-4d09-8bbe-4402fde82445",
+      "image_id": "CEX (6476).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.42142663,
+    "weight": 2.372892
+  },
+  {
+    "source": {
+      "id": "597ee78d-45d8-412d-9ead-e41c3b00649c",
+      "image_id": "CEX (5471).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "5b8fd572-50ec-4381-8ad3-22dd9c0cbef9",
+      "image_id": "CEX (6819).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.25977686,
+    "weight": 3.849458
+  },
+  {
+    "source": {
+      "id": "597ee78d-45d8-412d-9ead-e41c3b00649c",
+      "image_id": "CEX (5471).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "c7f9c195-75cb-4508-86cf-b1279e33adbc",
+      "image_id": "CEX (5696).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.47580558,
+    "weight": 2.101699
+  },
+  {
+    "source": {
+      "id": "597ee78d-45d8-412d-9ead-e41c3b00649c",
+      "image_id": "CEX (5471).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "64ab18b2-20e3-4d09-8bbe-4402fde82445",
+      "image_id": "CEX (6476).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.49997806,
+    "weight": 2.000088
+  },
+  {
+    "source": {
+      "id": "597ee78d-45d8-412d-9ead-e41c3b00649c",
+      "image_id": "CEX (5471).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
+      "image_id": "CEX (5580).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.50079212,
+    "weight": 1.996837
+  },
+  {
+    "source": {
+      "id": "597ee78d-45d8-412d-9ead-e41c3b00649c",
+      "image_id": "CEX (5471).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "dfd5d2c8-a25c-4027-8e45-ebe61fd8658e",
+      "image_id": "CEX (5379).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.50564634,
+    "weight": 1.977667
+  },
+  {
+    "source": {
+      "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
+      "image_id": "CEX (5580).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "c7f9c195-75cb-4508-86cf-b1279e33adbc",
+      "image_id": "CEX (5696).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.1296879,
+    "weight": 7.710819
+  },
+  {
+    "source": {
+      "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
+      "image_id": "CEX (5580).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e9f0753f-14a0-4cc5-9bad-2c2f3d6e3e3e",
+      "image_id": "CEX (2).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.15844366,
+    "weight": 6.311392
+  },
+  {
+    "source": {
+      "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
+      "image_id": "CEX (5580).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "4467a4f1-d1dd-40de-aae6-d6df60cda979",
+      "image_id": "CEX (1).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.22192868,
+    "weight": 4.505952
+  },
+  {
+    "source": {
+      "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
+      "image_id": "CEX (5580).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "5b8fd572-50ec-4381-8ad3-22dd9c0cbef9",
+      "image_id": "CEX (6819).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.32201348,
+    "weight": 3.10546
+  },
+  {
+    "source": {
+      "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
+      "image_id": "CEX (5580).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "dfd5d2c8-a25c-4027-8e45-ebe61fd8658e",
+      "image_id": "CEX (5379).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.36137094,
+    "weight": 2.76724
+  },
+  {
+    "source": {
+      "id": "c7f9c195-75cb-4508-86cf-b1279e33adbc",
+      "image_id": "CEX (5696).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
+      "image_id": "CEX (5580).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.1296879,
+    "weight": 7.710819
+  },
+  {
+    "source": {
+      "id": "c7f9c195-75cb-4508-86cf-b1279e33adbc",
+      "image_id": "CEX (5696).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "4467a4f1-d1dd-40de-aae6-d6df60cda979",
+      "image_id": "CEX (1).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.17045609,
+    "weight": 5.866613
+  },
+  {
+    "source": {
+      "id": "c7f9c195-75cb-4508-86cf-b1279e33adbc",
+      "image_id": "CEX (5696).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e9f0753f-14a0-4cc5-9bad-2c2f3d6e3e3e",
+      "image_id": "CEX (2).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.19507257,
+    "weight": 5.126297
+  },
+  {
+    "source": {
+      "id": "c7f9c195-75cb-4508-86cf-b1279e33adbc",
+      "image_id": "CEX (5696).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "64ab18b2-20e3-4d09-8bbe-4402fde82445",
+      "image_id": "CEX (6476).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.32152053,
+    "weight": 3.110221
+  },
+  {
+    "source": {
+      "id": "c7f9c195-75cb-4508-86cf-b1279e33adbc",
+      "image_id": "CEX (5696).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e2affd06-a834-4eba-942b-d41d8282fef0",
+      "image_id": "CEX (5725).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.32611165,
+    "weight": 3.066434
+  },
+  {
+    "source": {
+      "id": "e2affd06-a834-4eba-942b-d41d8282fef0",
+      "image_id": "CEX (5725).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "64ab18b2-20e3-4d09-8bbe-4402fde82445",
+      "image_id": "CEX (6476).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.3059811,
+    "weight": 3.268176
+  },
+  {
+    "source": {
+      "id": "e2affd06-a834-4eba-942b-d41d8282fef0",
+      "image_id": "CEX (5725).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "c7f9c195-75cb-4508-86cf-b1279e33adbc",
+      "image_id": "CEX (5696).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.32611165,
+    "weight": 3.066434
+  },
+  {
+    "source": {
+      "id": "e2affd06-a834-4eba-942b-d41d8282fef0",
+      "image_id": "CEX (5725).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e9f0753f-14a0-4cc5-9bad-2c2f3d6e3e3e",
+      "image_id": "CEX (2).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.32857792,
+    "weight": 3.043418
+  },
+  {
+    "source": {
+      "id": "e2affd06-a834-4eba-942b-d41d8282fef0",
+      "image_id": "CEX (5725).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "4bd26de5-7f15-4a2e-8aed-2e4884597378",
+      "image_id": "CEX (3).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.33422451,
+    "weight": 2.992001
+  },
+  {
+    "source": {
+      "id": "e2affd06-a834-4eba-942b-d41d8282fef0",
+      "image_id": "CEX (5725).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
+      "image_id": "CEX (5580).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.39822128,
+    "weight": 2.511167
+  },
+  {
+    "source": {
+      "id": "64ab18b2-20e3-4d09-8bbe-4402fde82445",
+      "image_id": "CEX (6476).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "4467a4f1-d1dd-40de-aae6-d6df60cda979",
+      "image_id": "CEX (1).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.28067338,
+    "weight": 3.56286
+  },
+  {
+    "source": {
+      "id": "64ab18b2-20e3-4d09-8bbe-4402fde82445",
+      "image_id": "CEX (6476).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e2affd06-a834-4eba-942b-d41d8282fef0",
+      "image_id": "CEX (5725).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.3059811,
+    "weight": 3.268176
+  },
+  {
+    "source": {
+      "id": "64ab18b2-20e3-4d09-8bbe-4402fde82445",
+      "image_id": "CEX (6476).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "c7f9c195-75cb-4508-86cf-b1279e33adbc",
+      "image_id": "CEX (5696).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.32152053,
+    "weight": 3.110221
+  },
+  {
+    "source": {
+      "id": "64ab18b2-20e3-4d09-8bbe-4402fde82445",
+      "image_id": "CEX (6476).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
+      "image_id": "CEX (5580).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.3860846,
+    "weight": 2.590106
+  },
+  {
+    "source": {
+      "id": "64ab18b2-20e3-4d09-8bbe-4402fde82445",
+      "image_id": "CEX (6476).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e9f0753f-14a0-4cc5-9bad-2c2f3d6e3e3e",
+      "image_id": "CEX (2).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.41022787,
+    "weight": 2.43767
+  },
+  {
+    "source": {
+      "id": "5b8fd572-50ec-4381-8ad3-22dd9c0cbef9",
+      "image_id": "CEX (6819).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "597ee78d-45d8-412d-9ead-e41c3b00649c",
+      "image_id": "CEX (5471).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.25977686,
+    "weight": 3.849458
+  },
+  {
+    "source": {
+      "id": "5b8fd572-50ec-4381-8ad3-22dd9c0cbef9",
+      "image_id": "CEX (6819).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
+      "image_id": "CEX (5580).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.32201348,
+    "weight": 3.10546
+  },
+  {
+    "source": {
+      "id": "5b8fd572-50ec-4381-8ad3-22dd9c0cbef9",
+      "image_id": "CEX (6819).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "c7f9c195-75cb-4508-86cf-b1279e33adbc",
+      "image_id": "CEX (5696).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.33744054,
+    "weight": 2.963485
+  },
+  {
+    "source": {
+      "id": "5b8fd572-50ec-4381-8ad3-22dd9c0cbef9",
+      "image_id": "CEX (6819).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e9f0753f-14a0-4cc5-9bad-2c2f3d6e3e3e",
+      "image_id": "CEX (2).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.36964087,
+    "weight": 2.705329
+  },
+  {
+    "source": {
+      "id": "5b8fd572-50ec-4381-8ad3-22dd9c0cbef9",
+      "image_id": "CEX (6819).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "target": {
+      "id": "dfd5d2c8-a25c-4027-8e45-ebe61fd8658e",
+      "image_id": "CEX (5379).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.39982715,
+    "weight": 2.501081
+  },
+  {
+    "source": {
+      "id": "17426c3b-14d3-4726-b069-9f402940081f",
+      "image_id": "PG (5308).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "3e818a83-3db3-4b56-ae18-ec7d91174e93",
+      "image_id": "PG (5312).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.02380004,
+    "weight": 42.01674
+  },
+  {
+    "source": {
+      "id": "17426c3b-14d3-4726-b069-9f402940081f",
+      "image_id": "PG (5308).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e4080586-5415-4c9d-b334-b9ce09124e43",
+      "image_id": "PG (5310).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.03125294,
+    "weight": 31.996986
+  },
+  {
+    "source": {
+      "id": "17426c3b-14d3-4726-b069-9f402940081f",
+      "image_id": "PG (5308).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "be4cee9a-bebb-4948-a401-1817a9ff7fad",
+      "image_id": "PG (5309).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.23063711,
+    "weight": 4.335816
+  },
+  {
+    "source": {
+      "id": "17426c3b-14d3-4726-b069-9f402940081f",
+      "image_id": "PG (5308).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "36e19a4c-b664-49dc-9ebd-cc0c65aae712",
+      "image_id": "PG (5311).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.24506561,
+    "weight": 4.08054
+  },
+  {
+    "source": {
+      "id": "17426c3b-14d3-4726-b069-9f402940081f",
+      "image_id": "PG (5308).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8b91792c-5481-41e5-adfb-c537804f72cd",
+      "image_id": "PG (567).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.34961054,
+    "weight": 2.860326
+  },
+  {
+    "source": {
+      "id": "be4cee9a-bebb-4948-a401-1817a9ff7fad",
+      "image_id": "PG (5309).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "36e19a4c-b664-49dc-9ebd-cc0c65aae712",
+      "image_id": "PG (5311).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.00453638,
+    "weight": 220.440311
+  },
+  {
+    "source": {
+      "id": "be4cee9a-bebb-4948-a401-1817a9ff7fad",
+      "image_id": "PG (5309).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "17426c3b-14d3-4726-b069-9f402940081f",
+      "image_id": "PG (5308).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.23063711,
+    "weight": 4.335816
+  },
+  {
+    "source": {
+      "id": "be4cee9a-bebb-4948-a401-1817a9ff7fad",
+      "image_id": "PG (5309).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "3e818a83-3db3-4b56-ae18-ec7d91174e93",
+      "image_id": "PG (5312).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.25091407,
+    "weight": 3.985428
+  },
+  {
+    "source": {
+      "id": "be4cee9a-bebb-4948-a401-1817a9ff7fad",
+      "image_id": "PG (5309).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e4080586-5415-4c9d-b334-b9ce09124e43",
+      "image_id": "PG (5310).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.27864382,
+    "weight": 3.588811
+  },
+  {
+    "source": {
+      "id": "be4cee9a-bebb-4948-a401-1817a9ff7fad",
+      "image_id": "PG (5309).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8b91792c-5481-41e5-adfb-c537804f72cd",
+      "image_id": "PG (567).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.29589094,
+    "weight": 3.379624
+  },
+  {
+    "source": {
+      "id": "e4080586-5415-4c9d-b334-b9ce09124e43",
+      "image_id": "PG (5310).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "3e818a83-3db3-4b56-ae18-ec7d91174e93",
+      "image_id": "PG (5312).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.01515711,
+    "weight": 65.975638
+  },
+  {
+    "source": {
+      "id": "e4080586-5415-4c9d-b334-b9ce09124e43",
+      "image_id": "PG (5310).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "17426c3b-14d3-4726-b069-9f402940081f",
+      "image_id": "PG (5308).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.03125294,
+    "weight": 31.996986
+  },
+  {
+    "source": {
+      "id": "e4080586-5415-4c9d-b334-b9ce09124e43",
+      "image_id": "PG (5310).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "be4cee9a-bebb-4948-a401-1817a9ff7fad",
+      "image_id": "PG (5309).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.27864382,
+    "weight": 3.588811
+  },
+  {
+    "source": {
+      "id": "e4080586-5415-4c9d-b334-b9ce09124e43",
+      "image_id": "PG (5310).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "36e19a4c-b664-49dc-9ebd-cc0c65aae712",
+      "image_id": "PG (5311).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.29191008,
+    "weight": 3.425712
+  },
+  {
+    "source": {
+      "id": "e4080586-5415-4c9d-b334-b9ce09124e43",
+      "image_id": "PG (5310).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "874fdd8b-e898-4d5d-b0fa-e3ef04bd19cd",
+      "image_id": "PG (5947).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.3443711,
+    "weight": 2.903844
+  },
+  {
+    "source": {
+      "id": "36e19a4c-b664-49dc-9ebd-cc0c65aae712",
+      "image_id": "PG (5311).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "be4cee9a-bebb-4948-a401-1817a9ff7fad",
+      "image_id": "PG (5309).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.00453638,
+    "weight": 220.440311
+  },
+  {
+    "source": {
+      "id": "36e19a4c-b664-49dc-9ebd-cc0c65aae712",
+      "image_id": "PG (5311).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "17426c3b-14d3-4726-b069-9f402940081f",
+      "image_id": "PG (5308).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.24506561,
+    "weight": 4.08054
+  },
+  {
+    "source": {
+      "id": "36e19a4c-b664-49dc-9ebd-cc0c65aae712",
+      "image_id": "PG (5311).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "3e818a83-3db3-4b56-ae18-ec7d91174e93",
+      "image_id": "PG (5312).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.26607095,
+    "weight": 3.758396
+  },
+  {
+    "source": {
+      "id": "36e19a4c-b664-49dc-9ebd-cc0c65aae712",
+      "image_id": "PG (5311).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e4080586-5415-4c9d-b334-b9ce09124e43",
+      "image_id": "PG (5310).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.29191008,
+    "weight": 3.425712
+  },
+  {
+    "source": {
+      "id": "36e19a4c-b664-49dc-9ebd-cc0c65aae712",
+      "image_id": "PG (5311).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8b91792c-5481-41e5-adfb-c537804f72cd",
+      "image_id": "PG (567).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.30890425,
+    "weight": 3.237249
+  },
+  {
+    "source": {
+      "id": "3e818a83-3db3-4b56-ae18-ec7d91174e93",
+      "image_id": "PG (5312).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e4080586-5415-4c9d-b334-b9ce09124e43",
+      "image_id": "PG (5310).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.01515711,
+    "weight": 65.975638
+  },
+  {
+    "source": {
+      "id": "3e818a83-3db3-4b56-ae18-ec7d91174e93",
+      "image_id": "PG (5312).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "17426c3b-14d3-4726-b069-9f402940081f",
+      "image_id": "PG (5308).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.02380004,
+    "weight": 42.01674
+  },
+  {
+    "source": {
+      "id": "3e818a83-3db3-4b56-ae18-ec7d91174e93",
+      "image_id": "PG (5312).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "be4cee9a-bebb-4948-a401-1817a9ff7fad",
+      "image_id": "PG (5309).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.25091407,
+    "weight": 3.985428
+  },
+  {
+    "source": {
+      "id": "3e818a83-3db3-4b56-ae18-ec7d91174e93",
+      "image_id": "PG (5312).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "36e19a4c-b664-49dc-9ebd-cc0c65aae712",
+      "image_id": "PG (5311).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.26607095,
+    "weight": 3.758396
+  },
+  {
+    "source": {
+      "id": "3e818a83-3db3-4b56-ae18-ec7d91174e93",
+      "image_id": "PG (5312).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8b91792c-5481-41e5-adfb-c537804f72cd",
+      "image_id": "PG (567).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.351386,
+    "weight": 2.845873
+  },
+  {
+    "source": {
+      "id": "20a1efef-2f70-46d2-a0a5-53aa5948d1d5",
+      "image_id": "PG (565).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "aa0a0e9d-582b-46bd-ae4a-1dc25908c50c",
+      "image_id": "PG (566).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.06174943,
+    "weight": 16.194483
+  },
+  {
+    "source": {
+      "id": "20a1efef-2f70-46d2-a0a5-53aa5948d1d5",
+      "image_id": "PG (565).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8b91792c-5481-41e5-adfb-c537804f72cd",
+      "image_id": "PG (567).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.10751066,
+    "weight": 9.301403
+  },
+  {
+    "source": {
+      "id": "20a1efef-2f70-46d2-a0a5-53aa5948d1d5",
+      "image_id": "PG (565).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "3e818a83-3db3-4b56-ae18-ec7d91174e93",
+      "image_id": "PG (5312).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.42777577,
+    "weight": 2.337673
+  },
+  {
+    "source": {
+      "id": "20a1efef-2f70-46d2-a0a5-53aa5948d1d5",
+      "image_id": "PG (565).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "17426c3b-14d3-4726-b069-9f402940081f",
+      "image_id": "PG (5308).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.43084175,
+    "weight": 2.321038
+  },
+  {
+    "source": {
+      "id": "20a1efef-2f70-46d2-a0a5-53aa5948d1d5",
+      "image_id": "PG (565).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "be4cee9a-bebb-4948-a401-1817a9ff7fad",
+      "image_id": "PG (5309).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.4577233,
+    "weight": 2.184726
+  },
+  {
+    "source": {
+      "id": "aa0a0e9d-582b-46bd-ae4a-1dc25908c50c",
+      "image_id": "PG (566).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "20a1efef-2f70-46d2-a0a5-53aa5948d1d5",
+      "image_id": "PG (565).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.06174943,
+    "weight": 16.194483
+  },
+  {
+    "source": {
+      "id": "aa0a0e9d-582b-46bd-ae4a-1dc25908c50c",
+      "image_id": "PG (566).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8b91792c-5481-41e5-adfb-c537804f72cd",
+      "image_id": "PG (567).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.12052396,
+    "weight": 8.297105
+  },
+  {
+    "source": {
+      "id": "aa0a0e9d-582b-46bd-ae4a-1dc25908c50c",
+      "image_id": "PG (566).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "3e818a83-3db3-4b56-ae18-ec7d91174e93",
+      "image_id": "PG (5312).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.46562205,
+    "weight": 2.147665
+  },
+  {
+    "source": {
+      "id": "aa0a0e9d-582b-46bd-ae4a-1dc25908c50c",
+      "image_id": "PG (566).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "17426c3b-14d3-4726-b069-9f402940081f",
+      "image_id": "PG (5308).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.47577432,
+    "weight": 2.101837
+  },
+  {
+    "source": {
+      "id": "aa0a0e9d-582b-46bd-ae4a-1dc25908c50c",
+      "image_id": "PG (566).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "be4cee9a-bebb-4948-a401-1817a9ff7fad",
+      "image_id": "PG (5309).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.49597687,
+    "weight": 2.016223
+  },
+  {
+    "source": {
+      "id": "8b91792c-5481-41e5-adfb-c537804f72cd",
+      "image_id": "PG (567).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "20a1efef-2f70-46d2-a0a5-53aa5948d1d5",
+      "image_id": "PG (565).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.10751066,
+    "weight": 9.301403
+  },
+  {
+    "source": {
+      "id": "8b91792c-5481-41e5-adfb-c537804f72cd",
+      "image_id": "PG (567).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "aa0a0e9d-582b-46bd-ae4a-1dc25908c50c",
+      "image_id": "PG (566).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.12052396,
+    "weight": 8.297105
+  },
+  {
+    "source": {
+      "id": "8b91792c-5481-41e5-adfb-c537804f72cd",
+      "image_id": "PG (567).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "be4cee9a-bebb-4948-a401-1817a9ff7fad",
+      "image_id": "PG (5309).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.29589094,
+    "weight": 3.379624
+  },
+  {
+    "source": {
+      "id": "8b91792c-5481-41e5-adfb-c537804f72cd",
+      "image_id": "PG (567).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "36e19a4c-b664-49dc-9ebd-cc0c65aae712",
+      "image_id": "PG (5311).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.30890425,
+    "weight": 3.237249
+  },
+  {
+    "source": {
+      "id": "8b91792c-5481-41e5-adfb-c537804f72cd",
+      "image_id": "PG (567).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "17426c3b-14d3-4726-b069-9f402940081f",
+      "image_id": "PG (5308).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.34961054,
+    "weight": 2.860326
+  },
+  {
+    "source": {
+      "id": "54fac735-56e6-445d-b123-2079225e49cd",
+      "image_id": "PG (589).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "6e2ff29d-e2b4-4f36-a9aa-79e4507e7ddf",
+      "image_id": "PG (593).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.04623737,
+    "weight": 21.627528
+  },
+  {
+    "source": {
+      "id": "54fac735-56e6-445d-b123-2079225e49cd",
+      "image_id": "PG (589).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "cc09520c-9347-40d9-bbf5-6fbd83c1d08e",
+      "image_id": "PG (591).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.04864708,
+    "weight": 20.556219
+  },
+  {
+    "source": {
+      "id": "54fac735-56e6-445d-b123-2079225e49cd",
+      "image_id": "PG (589).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "2173aa01-1613-4fbf-8b55-1ed478b2512e",
+      "image_id": "PG (594).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.05352131,
+    "weight": 18.684145
+  },
+  {
+    "source": {
+      "id": "54fac735-56e6-445d-b123-2079225e49cd",
+      "image_id": "PG (589).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "57cc0a19-57ab-4497-afd8-63312fda4f62",
+      "image_id": "PG (592).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.09120489,
+    "weight": 10.964324
+  },
+  {
+    "source": {
+      "id": "54fac735-56e6-445d-b123-2079225e49cd",
+      "image_id": "PG (589).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "888dc451-0ad3-4b4f-a054-900cb9ccb895",
+      "image_id": "PG (5950).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.68414441,
+    "weight": 1.46168
+  },
+  {
+    "source": {
+      "id": "cc09520c-9347-40d9-bbf5-6fbd83c1d08e",
+      "image_id": "PG (591).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "6e2ff29d-e2b4-4f36-a9aa-79e4507e7ddf",
+      "image_id": "PG (593).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.01531153,
+    "weight": 65.310249
+  },
+  {
+    "source": {
+      "id": "cc09520c-9347-40d9-bbf5-6fbd83c1d08e",
+      "image_id": "PG (591).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "54fac735-56e6-445d-b123-2079225e49cd",
+      "image_id": "PG (589).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.04864708,
+    "weight": 20.556219
+  },
+  {
+    "source": {
+      "id": "cc09520c-9347-40d9-bbf5-6fbd83c1d08e",
+      "image_id": "PG (591).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "2173aa01-1613-4fbf-8b55-1ed478b2512e",
+      "image_id": "PG (594).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.09091688,
+    "weight": 10.999058
+  },
+  {
+    "source": {
+      "id": "cc09520c-9347-40d9-bbf5-6fbd83c1d08e",
+      "image_id": "PG (591).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "57cc0a19-57ab-4497-afd8-63312fda4f62",
+      "image_id": "PG (592).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.14133371,
+    "weight": 7.075453
+  },
+  {
+    "source": {
+      "id": "cc09520c-9347-40d9-bbf5-6fbd83c1d08e",
+      "image_id": "PG (591).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "888dc451-0ad3-4b4f-a054-900cb9ccb895",
+      "image_id": "PG (5950).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.69890305,
+    "weight": 1.430814
+  },
+  {
+    "source": {
+      "id": "57cc0a19-57ab-4497-afd8-63312fda4f62",
+      "image_id": "PG (592).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "2173aa01-1613-4fbf-8b55-1ed478b2512e",
+      "image_id": "PG (594).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.03958802,
+    "weight": 25.26017
+  },
+  {
+    "source": {
+      "id": "57cc0a19-57ab-4497-afd8-63312fda4f62",
+      "image_id": "PG (592).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "54fac735-56e6-445d-b123-2079225e49cd",
+      "image_id": "PG (589).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.09120489,
+    "weight": 10.964324
+  },
+  {
+    "source": {
+      "id": "57cc0a19-57ab-4497-afd8-63312fda4f62",
+      "image_id": "PG (592).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "6e2ff29d-e2b4-4f36-a9aa-79e4507e7ddf",
+      "image_id": "PG (593).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.12731424,
+    "weight": 7.854581
+  },
+  {
+    "source": {
+      "id": "57cc0a19-57ab-4497-afd8-63312fda4f62",
+      "image_id": "PG (592).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "cc09520c-9347-40d9-bbf5-6fbd83c1d08e",
+      "image_id": "PG (591).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.14133371,
+    "weight": 7.075453
+  },
+  {
+    "source": {
+      "id": "57cc0a19-57ab-4497-afd8-63312fda4f62",
+      "image_id": "PG (592).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "888dc451-0ad3-4b4f-a054-900cb9ccb895",
+      "image_id": "PG (5950).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.68164975,
+    "weight": 1.467029
+  },
+  {
+    "source": {
+      "id": "6e2ff29d-e2b4-4f36-a9aa-79e4507e7ddf",
+      "image_id": "PG (593).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "cc09520c-9347-40d9-bbf5-6fbd83c1d08e",
+      "image_id": "PG (591).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.01531153,
+    "weight": 65.310249
+  },
+  {
+    "source": {
+      "id": "6e2ff29d-e2b4-4f36-a9aa-79e4507e7ddf",
+      "image_id": "PG (593).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "54fac735-56e6-445d-b123-2079225e49cd",
+      "image_id": "PG (589).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.04623737,
+    "weight": 21.627528
+  },
+  {
+    "source": {
+      "id": "6e2ff29d-e2b4-4f36-a9aa-79e4507e7ddf",
+      "image_id": "PG (593).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "2173aa01-1613-4fbf-8b55-1ed478b2512e",
+      "image_id": "PG (594).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.09606239,
+    "weight": 10.409901
+  },
+  {
+    "source": {
+      "id": "6e2ff29d-e2b4-4f36-a9aa-79e4507e7ddf",
+      "image_id": "PG (593).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "57cc0a19-57ab-4497-afd8-63312fda4f62",
+      "image_id": "PG (592).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.12731424,
+    "weight": 7.854581
+  },
+  {
+    "source": {
+      "id": "6e2ff29d-e2b4-4f36-a9aa-79e4507e7ddf",
+      "image_id": "PG (593).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "888dc451-0ad3-4b4f-a054-900cb9ccb895",
+      "image_id": "PG (5950).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.68089589,
+    "weight": 1.468653
+  },
+  {
+    "source": {
+      "id": "2173aa01-1613-4fbf-8b55-1ed478b2512e",
+      "image_id": "PG (594).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "57cc0a19-57ab-4497-afd8-63312fda4f62",
+      "image_id": "PG (592).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.03958802,
+    "weight": 25.26017
+  },
+  {
+    "source": {
+      "id": "2173aa01-1613-4fbf-8b55-1ed478b2512e",
+      "image_id": "PG (594).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "54fac735-56e6-445d-b123-2079225e49cd",
+      "image_id": "PG (589).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.05352131,
+    "weight": 18.684145
+  },
+  {
+    "source": {
+      "id": "2173aa01-1613-4fbf-8b55-1ed478b2512e",
+      "image_id": "PG (594).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "cc09520c-9347-40d9-bbf5-6fbd83c1d08e",
+      "image_id": "PG (591).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.09091688,
+    "weight": 10.999058
+  },
+  {
+    "source": {
+      "id": "2173aa01-1613-4fbf-8b55-1ed478b2512e",
+      "image_id": "PG (594).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "6e2ff29d-e2b4-4f36-a9aa-79e4507e7ddf",
+      "image_id": "PG (593).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "distance": 0.09606239,
+    "weight": 10.409901
+  },
+  {
+    "source": {
+      "id": "2173aa01-1613-4fbf-8b55-1ed478b2512e",
+      "image_id": "PG (594).png",
+      "cluster": 3,
+      "isCenter": false
+    },
+    "target": {
+      "id": "888dc451-0ad3-4b4f-a054-900cb9ccb895",
+      "image_id": "PG (5950).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.70762169,
+    "weight": 1.413184
+  },
+  {
+    "source": {
+      "id": "32d3e6d2-7b2e-4497-bb9c-f59f55ce928b",
+      "image_id": "PG (5946).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "874fdd8b-e898-4d5d-b0fa-e3ef04bd19cd",
+      "image_id": "PG (5947).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.11325028,
+    "weight": 8.83
+  },
+  {
+    "source": {
+      "id": "32d3e6d2-7b2e-4497-bb9c-f59f55ce928b",
+      "image_id": "PG (5946).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "888dc451-0ad3-4b4f-a054-900cb9ccb895",
+      "image_id": "PG (5950).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.11464588,
+    "weight": 8.722512
+  },
+  {
+    "source": {
+      "id": "32d3e6d2-7b2e-4497-bb9c-f59f55ce928b",
+      "image_id": "PG (5946).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "4bd26de5-7f15-4a2e-8aed-2e4884597378",
+      "image_id": "CEX (3).png",
+      "cluster": 0,
+      "isCenter": false
+    },
+    "distance": 0.41574926,
+    "weight": 2.405296
+  },
+  {
+    "source": {
+      "id": "32d3e6d2-7b2e-4497-bb9c-f59f55ce928b",
+      "image_id": "PG (5946).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "8b91792c-5481-41e5-adfb-c537804f72cd",
+      "image_id": "PG (567).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.44030495,
+    "weight": 2.271153
+  },
+  {
+    "source": {
+      "id": "32d3e6d2-7b2e-4497-bb9c-f59f55ce928b",
+      "image_id": "PG (5946).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e4080586-5415-4c9d-b334-b9ce09124e43",
+      "image_id": "PG (5310).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.44492894,
+    "weight": 2.24755
+  },
+  {
+    "source": {
+      "id": "874fdd8b-e898-4d5d-b0fa-e3ef04bd19cd",
+      "image_id": "PG (5947).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "888dc451-0ad3-4b4f-a054-900cb9ccb895",
+      "image_id": "PG (5950).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.07593518,
+    "weight": 13.169127
+  },
+  {
+    "source": {
+      "id": "874fdd8b-e898-4d5d-b0fa-e3ef04bd19cd",
+      "image_id": "PG (5947).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "32d3e6d2-7b2e-4497-bb9c-f59f55ce928b",
+      "image_id": "PG (5946).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.11325028,
+    "weight": 8.83
+  },
+  {
+    "source": {
+      "id": "874fdd8b-e898-4d5d-b0fa-e3ef04bd19cd",
+      "image_id": "PG (5947).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e4080586-5415-4c9d-b334-b9ce09124e43",
+      "image_id": "PG (5310).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.3443711,
+    "weight": 2.903844
+  },
+  {
+    "source": {
+      "id": "874fdd8b-e898-4d5d-b0fa-e3ef04bd19cd",
+      "image_id": "PG (5947).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "3e818a83-3db3-4b56-ae18-ec7d91174e93",
+      "image_id": "PG (5312).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.37142532,
+    "weight": 2.692331
+  },
+  {
+    "source": {
+      "id": "874fdd8b-e898-4d5d-b0fa-e3ef04bd19cd",
+      "image_id": "PG (5947).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "17426c3b-14d3-4726-b069-9f402940081f",
+      "image_id": "PG (5308).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.3807659,
+    "weight": 2.626286
+  },
+  {
+    "source": {
+      "id": "888dc451-0ad3-4b4f-a054-900cb9ccb895",
+      "image_id": "PG (5950).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "874fdd8b-e898-4d5d-b0fa-e3ef04bd19cd",
+      "image_id": "PG (5947).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.07593518,
+    "weight": 13.169127
+  },
+  {
+    "source": {
+      "id": "888dc451-0ad3-4b4f-a054-900cb9ccb895",
+      "image_id": "PG (5950).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "32d3e6d2-7b2e-4497-bb9c-f59f55ce928b",
+      "image_id": "PG (5946).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "distance": 0.11464588,
+    "weight": 8.722512
+  },
+  {
+    "source": {
+      "id": "888dc451-0ad3-4b4f-a054-900cb9ccb895",
+      "image_id": "PG (5950).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "be4cee9a-bebb-4948-a401-1817a9ff7fad",
+      "image_id": "PG (5309).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.37633582,
+    "weight": 2.657201
+  },
+  {
+    "source": {
+      "id": "888dc451-0ad3-4b4f-a054-900cb9ccb895",
+      "image_id": "PG (5950).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "36e19a4c-b664-49dc-9ebd-cc0c65aae712",
+      "image_id": "PG (5311).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.38024124,
+    "weight": 2.629909
+  },
+  {
+    "source": {
+      "id": "888dc451-0ad3-4b4f-a054-900cb9ccb895",
+      "image_id": "PG (5950).png",
+      "cluster": 1,
+      "isCenter": false
+    },
+    "target": {
+      "id": "e4080586-5415-4c9d-b334-b9ce09124e43",
+      "image_id": "PG (5310).png",
+      "cluster": 2,
+      "isCenter": false
+    },
+    "distance": 0.41493094,
+    "weight": 2.41004
+  }
+]

@@ -5,12 +5,13 @@
 #     def weaviate_connect(self)  weaviate-client version 3.24.2.
 #     def weaviate_delete_and_create_schema(self)
 #     def weaviate_truncate(self)
-#     def weaviate_add_record(self, filename, image_vector, class_label, confidence_factor)
+#     def weaviate_add_record(self, filename, image_vector, class_label, confidence_factor,
+#                             entropy, png_timestamp, pca_x, pca_y)
 #     def weaviate_find_neighbors(self, image_vector, limit)
 #     def weaviate_row_count(self)
-#     def weaviate_fetch_record()
+#     def weaviate_fetch_record(limit)
 #
-# This code will connected with and maintain a weaviate database, if one is up and running.
+# This code will connect with and maintain a weaviate database, if one is up and running.
 #
 # To do.
 # (nothing)
@@ -75,7 +76,12 @@ class WeaviateDatabase:
                     "properties": [
                         {"name": "image_id", "dataType": ["string"], "description": "The image file name or ID"},
                         {"name": "class_label", "dataType": ["string"], "description": "The image label."},
-                        {"name": "confidence", "dataType": ["number"], "description": "Predicted confidence %"}
+                        {"name": "confidence", "dataType": ["number"], "description": "Predicted confidence %"},
+                        {"name": "entropy", "dataType": ["number"], "description": "The image entropy "},
+                        {"name": "png_timestamp", "dataType": ["string"], "description": "The png timestamp "},
+                        {"name": "pca_x", "dataType": ["number"], "description": "The PCA x coordinate "},
+                        {"name": "pca_y", "dataType": ["number"], "description": "The PCA y coordinate "},
+                        {"name": "kmeans_group", "dataType": ["number"], "description": "The K-means cluster group "}
                     ]
                 }
 
@@ -108,34 +114,43 @@ class WeaviateDatabase:
             print(f"Error thrown in GA_dataprocessing.weaviate_truncate:  {e}")
             return False
 
-    def weaviate_add_record(self, filename, image_vector, class_label, confidence_factor):
+    def weaviate_add_record(self, filename, image_vector, class_label,
+                            confidence_factor, image_entropy, png_timestamp,
+                            pca_x, pca_y, kmeans_group):
 
         try:
             if not self.weaviate_connect():
                 print("No connection to the database.")
-
             else:
-                data_objects = [
-                    {
-                        "image_id": filename,                    # string
-                        "class_label": class_label,              # string
-                        "confidence": float(confidence_factor),  # float
-                        "_id": str(uuid.uuid4())
-                    }
-                ]
+                # Step 1. prepare the image metadata.
+                image_properties = {
+                    "image_id": filename,
+                    "class_label": class_label,
+                    "confidence": float(confidence_factor),
+                    "image_entropy": image_entropy,
+                    "png_timestamp": png_timestamp,
+                    "pca_x": pca_x,
+                    "pca_y": pca_y,
+                    "kmeans_group": kmeans_group
+                }
 
-                for obj in data_objects:
-                    self.client_connection.data_object.create(
-                        data_object={
-                            "image_id": obj["image_id"],
-                            "class_label": obj["class_label"],
-                            "confidence": obj["confidence"]
-                        },
-                        class_name=self.weaviate_class_name,
-                        uuid=obj["_id"],
-                        vector=image_vector
-                    )
-                    print(f"Added record for {obj['image_id']}")
+                # Step 2. get a unique object identifier.
+                object_id = str(uuid.uuid4())
+
+                for key, value in image_properties.items():
+                    print(f"{key}: {type(value)}")
+
+                print(f"image_vector: {type(image_vector)}")
+
+                # Step 3. add the object to the database, passing the vector
+                #         separately from the metadata image properties.
+                self.client_connection.data_object.create(
+                    uuid=object_id,
+                    class_name=self.weaviate_class_name,
+                    data_object=image_properties,
+                    vector=image_vector
+                )
+                print(f"Added record to Weaviate:  {filename}")
 
                 return True
 
@@ -169,6 +184,7 @@ class WeaviateDatabase:
 
     def weaviate_row_count(self):
 
+        # This will count the records in the db.  It is for testing.
         try:
             if not self.weaviate_connect():
                 print("No connection to the database.")
@@ -223,6 +239,11 @@ class WeaviateDatabase:
                         "image_id",
                         "class_label",
                         "confidence",
+                        "image_entropy",
+                        "png_timestamp",
+                        "pca_x",
+                        "pca_y",
+                        "kmeans_group"
                     ]
                 )
                 .with_additional(["id", "vector"])  # <--- this is the key
@@ -231,8 +252,8 @@ class WeaviateDatabase:
             )
 
             # print results, if needed, for debugging.
-            # for item in result['data']['Get']['CrystalImage']:
-            #    print(item)
+            for item in result['data']['Get']['CrystalImage']:
+                print(item)
 
             return result
 

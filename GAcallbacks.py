@@ -1,7 +1,7 @@
 # The Georgia project on https://github.com/KatherineMossDeveloper/The-Georgia-Project/tree/main
 # GAcallbacks.py 
 #
-# This file contains callbacks for model created in GAmain.py.
+# This file contains callbacks for feature_model created in GAmain.py.
 #
 # def standard_early_stopping
 # class ClassWiseMetricsCallback
@@ -22,7 +22,7 @@ standard_early_stopping = EarlyStopping(
     monitor='val_loss',  # Metric to monitor
     patience=50,         # Number of epochs with no improvement after which training will stop
     min_delta=0.001,     # Minimum change to qualify as an improvement
-    restore_best_weights=True,  # Restore model weights from the epoch with the best value of the monitored metric
+    restore_best_weights=True,  # Restore feature_model weights from the epoch with the best value of the monitored metric
     verbose=1            # Print messages when stopping
 )
 

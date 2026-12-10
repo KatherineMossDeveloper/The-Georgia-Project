@@ -7,7 +7,7 @@
 #
 #  class AnalysisRunner                              shared variables, like deliverables folder.
 #  def generate_deliverables                         drive the creation of the deliverables.
-#  def save_model_to_disk                            save model to h5 and onnx formats.
+#  def save_model_to_disk                            save feature_model to h5 and onnx formats.
 #  def metrics_plot                                  plots accuracies, etc.
 #  def test_eval                                     class wise breakdown of test metrics
 #  def confusion                                     create a confusion matrix
@@ -36,8 +36,8 @@ plot_color = get_color(250, 250, 250)        # off-white
 # This class will set hold the shared variables for all the deliverables
 # which are generated after the training is completed in GAmodel.py.  The
 # generate_deliverables function will call 4 other functions that save the
-# model to disk, create plots and text files to capture the metrics when testing
-# the model.
+# feature_model to disk, create plots and text files to capture the metrics when testing
+# the feature_model.
 class AnalysisRunner:
     def __init__(self, name="unspecified", prefix="", folder="", classes=None):
 
@@ -50,7 +50,7 @@ class AnalysisRunner:
 
     def generate_deliverables(self, model, test_generator, lr_logger):
 
-        self.save_model_to_disk(model)         # save the model.
+        self.save_model_to_disk(model)         # save the feature_model.
         self.metrics_plot(lr_logger)           # plot metrics.
         self.test_eval(model, test_generator)  # print the test results.
         self.confusion(model, test_generator)  # draw confusion matrix.
@@ -147,7 +147,7 @@ class AnalysisRunner:
             file.write(report)    
     
     # This function will create a plot showing how many correct and incorrect
-    # labels that the model predicted for the two classes PG and CEX.
+    # labels that the feature_model predicted for the two classes PG and CEX.
     def confusion(self, model, test_gen):
 
         # Generates a confusion matrix at the end of training.

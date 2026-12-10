@@ -6,9 +6,9 @@
 # color_palette_small        hand full of colors, in order to control color scheme with
 #                            small data collections.
 # color_palette_large        many colors for large data collections.
-# get_model                  creates a ResNet101 model for both training and CAM overlays.
+# get_model                  creates a ResNet101 feature_model for both training and CAM overlays.
 # load_and_preprocess_image  loads an image, converts to np array, then does resnet preprocess.
-# print_elapsed_time         report how long training the model took.
+# print_elapsed_time         report how long training the feature_model took.
 # print_model_details        print the number of trainable and non-trainable layers.
 # get_color                  returns normalized RGB values for plots.
 # get_plot_color_objects     returns a colormap for matplotlib & d3blocks, plus a matplotlib legend
@@ -44,7 +44,7 @@ color_palette_large = [
 ]
 
 
-# Function to create a ResNet101 model.
+# Function to create a ResNet101 feature_model.
 def get_model(weights=None):
 
     base_model = tf.keras.applications.ResNet101(
@@ -64,9 +64,9 @@ def get_model(weights=None):
 
     model = tf.keras.Model(inputs=base_model.input, outputs=out)
 
-    print("before model summary for Training")
+    print("before feature_model summary for Training")
     model.summary()
-    print("after model summary for Training")
+    print("after feature_model summary for Training")
 
     return base_model, model
 
@@ -80,7 +80,7 @@ def load_and_preprocess_image(img_path, target_size=(224, 224)):
     # Convert the image to a NumPy array
     image_array = image.img_to_array(img)
 
-    # Add batch dimension (the model expects a batch of images, not just one)
+    # Add batch dimension (the feature_model expects a batch of images, not just one)
     image_array = np.expand_dims(image_array, axis=0)  # Shape: [1, 224, 224, 3]
 
     # Apply ResNet-specific preprocessing.  Scaling & mean sub. can make training faster and more stable.
@@ -92,7 +92,7 @@ def load_and_preprocess_image(img_path, target_size=(224, 224)):
     return image_array
 
 
-# report how long training the model took.
+# report how long training the feature_model took.
 def print_elapsed_time(start_time):
     time_elapsed = datetime.now() - start_time
     print('Time elapsed (hh:mm:ss.ms) {}'.format(time_elapsed))

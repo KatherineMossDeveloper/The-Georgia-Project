@@ -5,7 +5,7 @@
 #
 # camoverlays_driver
 #  generate_images_orig224()  create a set of the original images, but with 224x224 dimensions.
-#  get_model()                create a ResNet101 model, using the weights file created in GA.
+#  get_model()                create a ResNet101 feature_model, using the weights file created in GA.
 #  get_cam_color_scheme()     create a color scheme
 #  run_layercam()             drive the creation of CAM images and CAM overlay images.
 #    load_image()             load images
@@ -23,7 +23,7 @@ import numpy as np
 import tensorflow as tf
 from PIL import Image
 from pathlib import Path
-from GAutility import get_model, get_cam_color_scheme
+from GAutility import get_cam_color_scheme
 from tensorflow.keras.applications.resnet50 import preprocess_input
 
 # color scheme
@@ -199,7 +199,7 @@ def predict_class_index(model, image_array):
     # Forward pass (no .numpy() here)
     y = model(image_array, training=False)
 
-    # If the model returns multiple outputs, take the last one
+    # If the feature_model returns multiple outputs, take the last one
     if isinstance(y, (list, tuple)):
         y = y[-1]
 
@@ -281,7 +281,8 @@ def run_layercam(model, image_path, img_size=(224, 224),
         raise
 
 
-def camoverlays_driver(base_image_dir,
+def camoverlays_driver(data_class,
+                       base_image_dir,
                        original_images_dir,
                        original_images_224_dir,
                        cam_images_dir,
@@ -297,15 +298,13 @@ def camoverlays_driver(base_image_dir,
         DST_DIR = cam_overlay_images_dir        # BASE_DIR / "images_overlay_CAM"
         IMG_SIZE = image_size
 
-        # 1) Generate images from the originals to dimensions used by the model during training.
+        # 1) Generate images from the originals to dimensions used by the feature_model during training.
         generate_images_orig224(source_folder=ORIG_DIR, output_folder=ORIG_224_DIR)
 
-        # 2) Create a ResNet101 model and load the weights.
-        _, model = get_model(weights=None)  # get the model, skip the backbone 1st parameter.
-        weights_folder = base_dir / "images_testing/GAweights_2026-09-23_18-57-34.h5"
-        model.load_weights(weights_folder, by_name=True, skip_mismatch=False)
+        # 2)  Use the classification feature_model created in the GA_dataprocessing.py.
+        model = data_class.classifier_model
 
-        # 3) Select a layer from the model.
+        # 3) Select a layer from the feature_model.
         # LAYERS = ["conv3_block4_out"]      # final CAM is 28x28; grid of dots
         # LAYERS = ["conv4_block23_out"]     # final CAM is 14x14; bigger grid of dots
         LAYERS = ["conv5_block2_out"]        # final CAM is 7x7; this worked.

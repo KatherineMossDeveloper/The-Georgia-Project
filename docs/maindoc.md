@@ -23,7 +23,7 @@
   <img src="../images/HeroSmall.png" alt="icon" style="vertical-align: middle; width: 20px; height: 20px;"/> The results.
 </a><br>
 <a href="#the-georgia-code-and-deliverables">
-  <img src="../images/HeroSmall.png" alt="icon" style="vertical-align: middle; width: 20px; height: 20px;"/> The Georgia code and deliverables.
+  <img src="../images/HeroSmall.png" alt="icon" style="vertical-align: middle; width: 20px; height: 20px;"/> The georgia code and deliverables.
 </a><br>
 <a href="#how-to-recreate-the-results">
   <img src="../images/HeroSmall.png" alt="icon" style="vertical-align: middle; width: 20px; height: 20px;"/> How to recreate the results.
@@ -123,12 +123,15 @@ Image by author.
 
 The folder structure is as follows during training, validation, and testing.  PG images are put in the “1” folders, and CEX are put in the “0” folders.  The `GAsplitDataIntoTrainValidandTest.py` code will set up these folders, and the `GAmain.py` code file will refer to these locations during training.  You will, of course, need to modify the code to match the folder structure on your computer.  See the “How to recreate the results” section for more.  
 
-…\GAtrainBinary\0  
-…\GAtrainBinary\1  
-…\GAvalidBinary\0  
-…\GAvalidBinary\1  
-…\GAtestBinary\0  
-…\GAtestBinary\1  
+…\GAtrainBinary  
+    \0  
+    \1  
+…\GAvalidBinary  
+    \0  
+    \1  
+…\GAtestBinary  
+    \0  
+    \1  
 [back to top](#content)  
 
 ## The results.  
@@ -174,7 +177,7 @@ D.  The final published version with dropouts and trainable ImageNet layers:  th
 Here is a note on the formatting of floats.  For some of the runs, for example GArun_27, the GAfinal_confusion_matrix.png showed 1 error, which is in the ‘test missed’ column.  Meanwhile, the ‘test acc’ column shows a note about the results of the GAFinalTestResults.txt.  In these runs, the final class-wise breakdown showed 100% in all categories.  This is due to the formatting of floats.  I could have changed the code perhaps, which produces the final class-wise breakdown, so that 4 decimals, or so, were used, but I did not bother to do that.  Also, seeing 100% anywhere in metrics in the machine learning world is, of course, a mark of over-fitting.  I do not believe that is a problem here.  
 [back to top](#content)  
 
-## The Georgia code and deliverables.  
+## The Georgia Project code and deliverables.  
 Sections a. through c. below are notes on the Python code files.  Sections d. through h. are the notes about the deliverables.  Let's start with a high-level look... 
   
 <img src="../images/codeoverview.png" alt="code overview" width="600" height="525">  
@@ -207,7 +210,7 @@ Finally, this code is called after the training, at which time it creates the pl
 c.  The inference code.  
 It is time to play.  After you trained the model, GA_visualize.py code will then instantiate the GA_dataprocessing.DataProcessor class. 
 
-The DataProcessor class will first instantiate the WeaviateDatabase class, in GA_weaviatedatabase.py, which contains connection and CRUD functions for the Weaviate vector database.  For anyone new to vector databases, it is a database that is built to contain vectors and sort them by their proximity to other vectors within the same collection <sup id="a7">[7](#f7)</sup>.  
+The DataProcessor class will first instantiate the WeaviateDatabase class, in GA_weaviatedatabase.py, which contains connection and CRUD functions for the Weaviate vector database.  For anyone new to vector databases, it is a database that is built to contain vectors and sort them by their proximity to other vectors within the same collection <sup id="a7">[7](#f6)</sup>.  
 
 The DataProcessor class will then perform inference on any png file that you give it. As an example of an inference run, here is a collection of images, most of which are from the GA dataset, with a few wildcards thrown in.  (I was surprised to see that Tara, The Cat, is in fact phenylglycine.)  
 ![InferenceExamples](../images/InferenceExample.png)  
@@ -215,7 +218,7 @@ Above is an illustration of the output from the GAinference.predict_driver code,
 
 Note that the weights file is in the same folder, as the code expects.  A weights file is created at the end of the training. The computer's date and time stamp are part of the name, so that previously created weights files are not overwritten.  Therefore, your weights files will have a different name than the one shown here, of course.  
 
-You can also download the GAweights file from the GitHub Georgia Project website.  There are two formats available.  The weights files are in HDF5, the default in Tensorflow, and ONNX, the cross-platform format.  Download the [HDF5 weights file](https://github.com/KatherineMossDeveloper/The-Georgia-Project/releases/download/v1.6.0/GAweights.h5) or the [ONNX weights file](https://github.com/KatherineMossDeveloper/The-Georgia-Project/releases/download/v1.6.0/GAweights.onnx) to the \images_testing folder where you downloaded the Georgia Project code on your PC.  
+You can also download the GAweights file from the GitHub Georgia Project website.  There are two formats available.  The weights files are in HDF5, the default in Tensorflow, and ONNX, the cross-platform format.  Download the [HDF5 weights file](https://github.com/KatherineMossDeveloper/The-Georgia-Project/releases/download/v1.6.0/GAweights.h5) or the [ONNX weights file](https://github.com/KatherineMossDeveloper/The-Georgia-Project/releases/download/v1.6.0/GAweights.onnx) to the \inference folder where you downloaded the Georgia Project code on your PC.  
 
 |image               |prediction                           |
 |--------------------|-------------------------------------|
@@ -250,12 +253,10 @@ Above is the GA_kmeansmatplotlib.py code using all the validation images, both f
 <img src="../images/Kmeans3k4clusterCloseup.png" alt="kmeans" width="400" height="400">  
 Image by author using Python code.  
 
-Above is a plot generated in much the same way, but I put a black dot, period symbol, instead of an image name.  I then zoomed in on the 'elbow' of the plot.  Note that the phenyglycine images line up neatly along the ‘forearm’ which points to the left.  These images also seem more uniform.  So, when you consider the orderliness of their march up the forearm, plus their uniform appearance, perhaps they are newly-formed crystals.  On the other hand, the phenylglycine images, along the  ‘upper arm,’ get a bit scattered, as they evolve to the right.  This might be showing us crystal growth that is getting more disorganized over time.  However, I may be reading too much into this close-up view.  Perhaps someone can add some comments on this?   
+Above is a plot generated in much the same way, but I put a black dot where an image name would be.  I then zoomed in on the 'elbow'.  Note that the phenyglycine images line up neatly along the left ‘arm’ of the graph.  These images also seem more uniform.  So, when you consider the orderliness of their march up the arm, plus their uniform appearance, perhaps they are newly-formed crystals.  On the other hand, the phenylglycine images, along the right ‘arm’ of the graph gets messy looking as they evolves outward.  This might be showing up crystal growth that is getting more disorganized over time.  However, I may be reading too much into this close-up view.  Perhaps someone can add some comments on this?   
 
-Lastly, the GA_visualize.py code will call the GA_similarityd3blocks.py code to create a D3blocks force-directed graph <sup id="a8">[8](#f8)</sup> of the vectors, as seen below.  To see a demonstration video of the force-directed graph animation, download the video of it and play it.  It's 15 seconds long.  You will see that the clusters are dragged around, so that they are arranged roughly in the pattern created in the kmeans, PCA scatter plots.
+Lastly, the GA_visualize.py code will call the GA_similarityd3blocks.py code to create a D3blocks plot of the vectors, as seen below.  To see a demonstration video of the force-directed graph animation, download the video of it and play it.  It's 15 seconds long.  You will see that the clusters are dragged around, so that they are arranged roughly in the pattern created in the kmeans, PCA scatter plots.
 The data lines up in about the same way despite the fact that they are in different spaces (Cartesian vs. force-directed graph) using different algorithms (kmeans, PCA vs. sklearn's cosine_similarity or, in the case of the Weaviate database, the default HNSW approximate nearest neighbor algorithm.)  
-
-Both GA_similarityd3blocks.py and GA_kmeansd3blocks.py call GA_dataprocessing.py add_note(), which adds a note explaining the plots.  This additional code is in HTML and added after the plot is created.  
 
 Here is a still image from the video. 
 <img src="../images/similarityd3blocks.png" alt="similarity" width="830" height="590">  
@@ -354,11 +355,11 @@ Step 6. view results.
    - All results files generated will be in your deliverables folder that you designated in the `GAmain.py` code file.  
 
 Step 7. play with it.  
-   - Lastly, there is a code file, `GA_visualize.py`, that will perform inference on any png file that you give it.  Edit `folder_prefix` to point to the location where you extracted the code earlier (not the data).  The code will then point to the \images_testing folder, which contains a few images from the project, plus a few stray images.  You could add your own png files there too.  Remember to copy a weights file there.  You can use the one you downloaded from the GitHub Georgia Project site, or use the one you created.    
+   - Lastly, there is a code file, `GA_visualize.py`, that will perform inference on any png file that you give it.  Edit `folder_prefix` to point to the location where you extracted the code earlier (not the data).  The code will then point to the \inference folder, which contains a few images from the project, plus a few stray images.  You could add your own png files there too.  
 
-The GA_visualize.py code will then perform kmeans, using PCA, with four centroids.  The code is set up to find the \kmeans directory in the location where you extracted the code earlier; i.e., the \images_testing folder is beside the \kmeans folder.  
+The GA_visualize.py code will then perform kmeans, using PCA, with four centroids.  The code is set up to find the \kmeans directory in the location where you extracted the code earlier; i.e., the \inference folder is beside the \kmeans folder.  
 
-   - Setting up the weights file.  There are two options with the weights file.  You can use the weights file that you created in Step 5, or you can use the weights file from the Georgia Project on GitHub.  Click here to download the [HDF5 weights file](https://github.com/KatherineMossDeveloper/The-Georgia-Project/releases/download/v1.5.0/GAweights.h5) or the [ONNX weights file](https://github.com/KatherineMossDeveloper/The-Georgia-Project/releases/download/v1.5.0/GAweights.onnx). Either way, save it to the existing \images_testing folder in the code folder on your pc.  Note that there is a `weights_file` variable in the `GA_visualize.py` code.  By default, it is expecting the weights file to be called "GAweights.h5".  Edit that as needed.  
+   - Setting up the weights file.  There are two options with the weights file.  You can use the weights file that you created in Step 5, or you can use the weights file from the Georgia Project on GitHub.  Click here to download the [HDF5 weights file](https://github.com/KatherineMossDeveloper/The-Georgia-Project/releases/download/v1.5.0/GAweights.h5) or the [ONNX weights file](https://github.com/KatherineMossDeveloper/The-Georgia-Project/releases/download/v1.5.0/GAweights.onnx). Either way, save it to the existing \inference folder in the code folder on your pc.  Note that there is a `weights_file` variable in the `GA_visualize.py` code.  By default, it is expecting the weights file to be called "GAweights.h5".  Edit that as needed.  
 
    - Run `GA_visualize.py`  The labeling and confidence factors will appear in the output window.  
 
@@ -440,7 +441,7 @@ My time zone is EST in the U.S.
 > [⏎](#a6)
  
 <sup id="f7">7</sup> 
-Weaviate is an open-source vector database, available on GitHub.  I downloaded the GitHub zip file, installed it, then ran it in a Docker container on my Win 10 pc.  I found the setup fairly straightforward.  The code in python to control the database bears no resemblance to SQL code, but I still found that writing the WeaviateDatabase class was fun.  
+Weaviate is an open-source vector database, available on GitHub.  I downloaded the GitHub zip file, installed it, then ran it in a Docker container on my Win 10 pc.  I found the setup fairly straightforward.  The code in python to control the database bears no resemblance to SQL code, but I still found that writing the WeaviateDatabase class was not bad.  
 
 Generally, to use my code, you can start the database, then create a client object in weaviate_connect. Once connected, delete and create a schema in weaviate_delete_and_create_schema.  Later in the code, add 'records' to the database, one at a time, using weaviate_add_record.  Each record contains identifying information, plus a vector.  The database kindly handles the creation of an 'index' that calculates the proximity of one vector to the others in the same collection or 'table' automatically.  Then call the query function, weaviate_find_neighbors, to ask for the nearest vectors to a given vector.  
 
@@ -448,32 +449,17 @@ Weaviate seemed pretty accommodating, in that it did not expect me to set up a t
   
 Here is the structure of GA_weaviatedatabase.py, which contains connections and CRUD functions.  
 
- class WeaviateDatabase  
-     def weaviate_connect(self)  weaviate-client version 3.24.2  
-     def weaviate_available()  
-     def weaviate_delete_and_create_schema()  
-     def weaviate_truncate(self)  
-     def weaviate_add_record(self, filename, image_vector)  
-     def weaviate_find_neighbors(self, image_vector, limit)  
-     def weaviate_row_count(self)  
-     def weaviate_fetch_record()  
-  
+ class WeaviateDatabase
+     def weaviate_connect(self)  weaviate-client version 3.24.2.
+     def weaviate_available()
+     def weaviate_delete_and_create_schema()
+     def weaviate_truncate(self)
+     def weaviate_add_record(self, filename, image_vector)
+     def weaviate_find_neighbors(self, image_vector, limit)
+     def weaviate_row_count(self)
+     def weaviate_fetch_record()
+
 
 For more on Weaviate, visit [Weaviate](https://weaviate.io/).  
 For more on Weaviate on GitHub, visit [Weaviate on GitHub](https://github.com/weaviate/weaviate).  
-[⏎](#a7)  
-
-<sup id="f8">8</sup> 
-Allow me to explain force-directed graphs (FDG) by comparing them with a 2D scatter plot.   
-
-A scatter plot presents exact, fixed points in space. The space is cartesian, meaning that the X and Y coordinates line up with each point. The value of each point is understood by its position relative to these axes and all the other points.  
-
-A force-directed graph presents points, or nodes, in space that are not fixed. The space is not cartesian. There are no axes. The value of each point is understood by its position relative to other points that it is connected to, by lines, or edges. The clusters remain generally cohesive because of values representing two physical forces, attraction and repulsion.  
-
-Since an FDG is less exacting that a scatter plot, you might ask what the value is. I would argue that since the points are unmoored, they are presented as an animation that the user can change in order to see more. The user can see not just the major relationships, but also the more tenuous ones, based on, for example, the thickness of the lines connecting the points, otherwise known as edges. The animation is also beautiful and engaging.  Aesthetics matter.  
-
-For more on D3Blocks on GitHub, visit [D3Blocks](https://github.com/d3blocks/d3blocks).  
-For more on force-directed graphs, visit [Force directed graph drawing](https://en.wikipedia.org/wiki/Force-directed_graph_drawing).  
-[⏎](#a8)  
-
-
+[⏎](#a7)

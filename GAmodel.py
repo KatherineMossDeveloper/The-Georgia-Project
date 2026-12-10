@@ -7,7 +7,7 @@
 #    def preliminaries(self)
 #    def train(self)
 #    def def create_model(self):(self)
-#    def report(self, model, test_generator, metrics_logger_callback)
+#    def report(self, feature_model, test_generator, metrics_logger_callback)
 #    def run(self)
 #
 # GAmain instantiates the class ModelTrainer, which calls preliminaries function.
@@ -15,7 +15,7 @@
 # The run function determine whether a CPU or GPU will be used.
 # The run function then calls train function.
 # The train function calls GAutility to set up the data objects.
-# The train function calls create_model to create the model and load weights.
+# The train function calls create_model to create the feature_model and load weights.
 # The train function calls report after training to create files for the metrics.
 #
 # To do.
@@ -64,21 +64,21 @@ class ModelTrainer:
         # create the data generators.
         train_generator, val_generator, test_generator = self.create_data_generators()
 
-        # set up a ResNet101 model.
+        # set up a ResNet101 feature_model.
         base_model, complete_model = get_model(self.weights)
 
-        # make some of the ResNet101 model's layers trainable.
+        # make some of the ResNet101 feature_model's layers trainable.
         model = self.make_layers_trainable(complete_model)
 
         # set up the callbacks.
         (early_stopping_callback, class_wise_metrics_callback,
          custom_early_stopping_callback, metrics_logger_callback) = self.create_callbacks(val_generator)
 
-        # configure a couple of things for the model.
+        # configure a couple of things for the feature_model.
         model.compile(loss='binary_crossentropy', metrics=['accuracy'])
         print_model_details(model)
 
-        # train the model
+        # train the feature_model
         model.fit(
             train_generator,
             steps_per_epoch=train_generator.samples // self.batch,
@@ -88,7 +88,7 @@ class ModelTrainer:
             callbacks=[early_stopping_callback, class_wise_metrics_callback,
                        custom_early_stopping_callback, metrics_logger_callback])
 
-        # show how the model performed.
+        # show how the feature_model performed.
         self.report(model, test_generator, metrics_logger_callback)
 
         return metrics_logger_callback
