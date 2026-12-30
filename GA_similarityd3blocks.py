@@ -78,7 +78,7 @@ def similarity3dblocks_withthedatabase(data_class, limit):
         result = data_class.weaviate_instance.weaviate_select_records(limit)
         print(f'Creating the vector list. {len(result)}')
 
-        # step 1: because the weaviate database is up and running, get the vectors from the database.
+        # step 1: the weaviate database is up and running, so get the vectors from the database.
         for item in result['data']['Get']['CrystalImage']:
             identifier = item.get('image_id')
             class_label = item.get('class_label')
@@ -136,8 +136,6 @@ def similarity3dblocks_withoutdatabase(data_class):
 
     try:
         print('Starting GA_similarityd3blocks.py')
-
-        print("Inside GA_similarityd3blocks.similarityd3blocks_driver().  There is no connection to the Weaviate database.")
         image_ids = list(data_class.vectors.keys())
         vector_array = np.array(list(data_class.vectors.values()))
         similarity_matrix = cosine_similarity(vector_array)

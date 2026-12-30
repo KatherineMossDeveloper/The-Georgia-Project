@@ -5,10 +5,13 @@
 #     def setup_data(self):
 #     def classifications_processing(self, feature_model, image_folder, file_type=".png", mod=1)
 #             loop through image files, get confidence %, create tooltips.
-#     def extract_features(feature_model, img_path)
 #     def featurevector_processing(self, num_clusters=4)
 #             extract features for each image in the folder, perform PCA to
 #             reduce these vectors to 2D, then do kmeans on them.
+#     def save_all_to_database(self)
+#     def save_all_to_json(self):
+#     def save_fdg_to_json(self, num_neighbors=5)
+#     def extract_features(feature_model, img_path)
 #     def add_note(self, file_path, note)
 #
 # This code will pull png files from a folder and do inference on each one, reporting the
@@ -38,7 +41,7 @@ from sklearn.neighbors import NearestNeighbors
 from tensorflow.keras.models import load_model
 from tensorflow.keras.models import Model
 from GAutility import load_and_preprocess_image, get_plot_color_objects
-from GA_weaviatedatabase import WeaviateDatabase
+from GA_weaviatedatabase import WeaviateDatabaseClass
 
 
 class DataProcessor:
@@ -68,7 +71,6 @@ class DataProcessor:
         self.normalized_files = []
         self.centroids_kmeans = []
         self.weaviate_instance = None
-        self.weaviate_connected = False
         self.pca = None
         self.client_connection = None
 
@@ -76,12 +78,11 @@ class DataProcessor:
 
         try:
             # The database.
-            # -instantiate the weaviate class,
-            # -see if it is up and running.
-            self.weaviate_instance = WeaviateDatabase(class_name="CrystalImage",
-                                                      class_description="OpenCrystalData vectors w/metadata",
-                                                      class_vectorizer="none")
-            self.weaviate_connected = self.weaviate_instance.weaviate_connect()
+            # -instantiate the weaviate class in GA_weaviatedatabase.py,
+            # -try to connect; see if it is up and running.
+            self.weaviate_instance = WeaviateDatabaseClass(class_name="CrystalImage",
+                                                           class_description="OpenCrystalData vectors w/metadata",
+                                                           class_vectorizer="none")
             print(f'connected? {self.weaviate_instance.weaviate_connected}')
 
             # Load the trained classification feature_model.
@@ -240,7 +241,7 @@ class DataProcessor:
         try:
             print(f'Starting GA_dataprocessing.py with {len(self.file_paths)} files.')
 
-            if self.weaviate_connected:
+            if self.weaviate_instance.weaviate_connected:
                 self.weaviate_instance.weaviate_delete_and_create_schema()
                 for filename in self.file_names:
                     self.weaviate_instance.weaviate_add_record(filename=filename,
